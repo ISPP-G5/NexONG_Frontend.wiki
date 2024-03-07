@@ -5,7 +5,7 @@ At the moment the API that the backend it is implementing it is not deploy so ri
 3. Make sure you are working with the last version of the develop branch in order to have the last updates of the API.
 4. In the frontend, we are going to use the library axios for the calls to the API. Here below you will see and example of how a call it is done.
   ```javascript
-axios.get(`${API_ENDPOINT}users`)
+axios.get(`${API_ENDPOINT}users/`)
     .then(response => {
         console.log(response.data);
     }, error => {
@@ -19,7 +19,7 @@ axios.get(`${API_ENDPOINT}users`)
 6. The URL of the API it is defined in a .env for production and development (one it is used for npm start and the other for npm build, needed for the deploy)
 7. In order to call a specific API for example users you could directly say:
  ```javascript
-axios.get(`${API_ENDPOINT}users`)
+axios.get(`${API_ENDPOINT}users/`)
     .then(response => {
         console.log(response.data);
     }, error => {
