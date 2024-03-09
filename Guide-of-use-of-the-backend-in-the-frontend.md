@@ -27,3 +27,4 @@ axios.get(`${API_ENDPOINT}users/`)
     });
 ```
 And the users API will be accessed. This applies for every API defined.
+You can check if the connection with the APIs of the backend work correctly by entering the console in the browser while you are in the home page and if it is working then it should appears the APIs printed in the console.
